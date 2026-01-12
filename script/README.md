@@ -1,0 +1,1 @@
+Python 3.11.0 est requis => crée un environnement Python3.11.0
