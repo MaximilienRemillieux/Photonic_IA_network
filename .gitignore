@@ -26,4 +26,4 @@ venv311*/
 Thumbs.db
 .vscode/
 .idea/
-.pdf
+*.pdf
